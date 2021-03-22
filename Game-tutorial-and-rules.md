@@ -42,6 +42,8 @@ On attack, unit's target can perform a counterattack. Counterattack will happen 
 * Targeted unit has the attacker in range
 * Targeted unit in not a ranged unit (RANGE = 1)
 
+![](https://i.imgur.com/uosxewH.png)
+
 In short, counterattacks only happen if a melee unit is attacked at close range.
 
 Counterattacks happen instantly. Two units at low health can kill each other in one turn.
