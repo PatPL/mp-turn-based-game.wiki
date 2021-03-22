@@ -44,6 +44,8 @@ On attack, unit's target can perform a counterattack. Counterattack will happen 
 
 In short, counterattacks only happen if a melee unit is attacked at close range.
 
+***
+
 After the attacks, units will attempt to move forward, starting with the ones closest to the enemy base. A unit can move forward, if it didn't attack, or if it dealt a killing blow to its target during the attack phase. A unit will only move forward, if it doesn't have an enemy in range, and in case of units with (SPEED > 1), a unit will stop moving as soon, as an enemy gets in its range. **The only exception to that rule is when a ranged unit kills an enemy while on a base field, it will move one field forward, even if it already has another enemy in range**
 
 Consider following scenario again.
@@ -53,10 +55,11 @@ Consider following scenario again.
 There are 4 possible outcomes:
 * 1, 2, 3 attack the blue unit. It survives. **Red units don't move**
 * 1, 2 attack, 3 kills the blue unit. **Only unit 3 moves**
-* 1, 2 attack, 3 kills the blue unit. **Only unit 3 moves**
+* 1 attacks, 2 kills the blue unit. **Units 2, 3 move**
+* 1 attacks, and kills the blue unit. **All red units move**
 
-Units on base fields are immune to damage. Instead, units will attack the base directly. Units on base fields are also immune to counterattacks. In the following example, during blue's turn, blue can attack the red unit with impunity, even though all of the counterattack conditions are met.
+***
+
+Units on base fields are immune to damage. Instead, enemy units will attack the base directly. Units on base fields are also immune to counterattacks. In the following example, during blue's turn, blue can attack the red unit with impunity, even though all of the counterattack conditions are met. Units attacking the base may still receive a counterattack. Even worse, ranged units on base fields can counterattack as well, and they deal double damage while doing so!
 
 ![](https://i.imgur.com/F1OvT44.png)
-
-Units attacking the base may still receive a counterattack. Even worse, ranged units on base fields can counterattack as well, and they deal double damage while doing so!
