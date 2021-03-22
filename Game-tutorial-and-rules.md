@@ -44,6 +44,10 @@ On attack, unit's target can perform a counterattack. Counterattack will happen 
 
 In short, counterattacks only happen if a melee unit is attacked at close range.
 
+Counterattacks happen instantly. Two units at low health can kill each other in one turn.
+
+Killing an enemy unit grants you 20 gold, regardless of how expensive that unit was. Same goes for your enemy though, so keep that in mind, and try to avoid spamming cheap units.
+
 ***
 
 After the attacks, units will attempt to move forward, starting with the ones closest to the enemy base. A unit can move forward, if it didn't attack, or if it dealt a killing blow to its target during the attack phase. A unit will only move forward, if it doesn't have an enemy in range, and in case of units with (SPEED > 1), a unit will stop moving as soon, as an enemy gets in its range. **The only exception to that rule is when a ranged unit kills an enemy while on a base field, it will move one field forward, even if it already has another enemy in range**
